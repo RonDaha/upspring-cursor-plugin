@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "upspring",
+  "version": "1.0.0",
+  "description": "Live advertising as structured, reasoning-ready context for your AI. Hooks, claims, offers, landing pages, and spend/traffic/sales grades over MCP.",
+  "author": {
+    "name": "Upspring",
+    "email": "ron@upspring.ai",
+    "url": "https://upspring.ai"
+  },
+  "homepage": "https://upspring.ai",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "advertising",
+    "ads",
+    "creative",
+    "market-intelligence"
+  ],
+  "repository": "https://github.com/RonDaha/upspring-cursor-plugin"
+}
