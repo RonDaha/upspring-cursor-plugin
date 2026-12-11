@@ -1,7 +1,7 @@
 {
   "name": "upspring",
   "version": "1.0.0",
-  "description": "Live advertising as structured, reasoning-ready context for your AI. Hooks, claims, offers, landing pages, and spend/traffic/sales grades over MCP.",
+  "description": "Live ads intelligence across 15M+ domains: advertiser spend and traffic tiers, how each advertiser sells and who they sell to, and ads added or removed each day, over MCP.",
   "author": {
     "name": "Upspring",
     "email": "ron@upspring.ai"
@@ -12,7 +12,7 @@
     "mcp",
     "advertising",
     "ads",
-    "creative",
+    "advertisers",
     "market-intelligence"
   ],
   "logo": "assets/logo.png",
