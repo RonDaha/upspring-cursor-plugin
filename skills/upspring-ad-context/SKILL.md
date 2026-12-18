@@ -21,5 +21,5 @@ Upspring turns live ads across 15M+ domains into structured, reasoning-ready con
 2. Use taxonomy and filter tools before dumping large ad lists.
 3. Prefer structured fields (landing pages, spend and traffic tiers) over raw HTML.
 4. Treat spend and traffic as modelled or third-party tiers, not exact numbers. Say that when you cite them.
-5. If auth fails, tell the user to reconnect Upspring OAuth in Cursor plugin settings. Do not ask them to paste an API key.
+5. If auth fails, tell the user to reconnect Upspring OAuth in your plugin settings. Do not ask them to paste an API key.
 6. Product and privacy links: https://upspring.ai, https://app.upspring.ai, https://www.upspring.ai/privacy-policy
