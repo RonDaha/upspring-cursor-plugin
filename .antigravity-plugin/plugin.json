@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "upspring",
+  "displayName": "Upspring",
+  "version": "1.0.0",
+  "description": "Live ads intelligence across 15M+ domains: advertiser spend and traffic tiers, how each advertiser sells and who they sell to, and ads added or removed each day.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which advertisers in skincare are scaling this week?",
+    "Look up the advertiser behind example.com and tell me how big it is and how it sells",
+    "Which advertisers added the most ads in the last 7 days?"
+  ],
+  "author": { "name": "Upspring", "url": "https://www.upspring.ai" },
+  "homepage": "https://www.upspring.ai/mcp",
+  "repository": "https://github.com/RonDaha/upspring-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["mcp", "advertising", "ads", "advertisers", "market-intelligence", "gtm"]
+}
