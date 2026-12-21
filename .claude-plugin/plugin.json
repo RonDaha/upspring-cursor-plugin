@@ -1,0 +1,16 @@
+{
+  "name": "upspring",
+  "displayName": "Upspring",
+  "version": "1.1.0",
+  "description": "Advertiser intelligence across 15M+ domains: advertiser volume and scale (spend and traffic tiers), ad velocity (ads added or removed), how advertisers sell and who they sell to, for market research, competitor benchmarking and campaign planning.",
+  "author": { "name": "Upspring", "email": "ron@upspring.ai", "url": "https://www.upspring.ai" },
+  "homepage": "https://www.upspring.ai",
+  "repository": "https://github.com/RonDaha/upspring-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["advertisers", "advertising intelligence", "market research", "competitor benchmarking", "campaign planning", "ad velocity", "mcp"],
+  "icon": "./assets/logo-plate-white.png",
+  "documentationUrl": "https://public-api.upspring.ai/v1/docs/ui",
+  "supportUrl": "https://help.upspring.ai",
+  "privacyPolicyUrl": "https://www.upspring.ai/privacy-policy",
+  "termsOfServiceUrl": "https://www.upspring.ai/terms-of-use"
+}

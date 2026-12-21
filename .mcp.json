@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "upspring": {
+      "type": "http",
+      "url": "https://api.upspring.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "upspring",
+  "version": "1.0.0",
+  "description": "Live ads intelligence across 15M+ domains: advertiser spend and traffic tiers, how each advertiser sells and who they sell to, and ads added or removed each day, via the hosted Upspring MCP server.",
+  "author": { "name": "Upspring", "email": "ron@upspring.ai", "url": "https://upspring.ai" },
+  "homepage": "https://upspring.ai",
+  "repository": "https://github.com/RonDaha/upspring-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["upspring", "upspring mcp", "upspring ads", "advertisers"],
+  "logo": "assets/logo.png"
+}
